@@ -1,5 +1,11 @@
 # Obsidian Embedded Code Title Plugin
 
+> [!IMPORTANT]
+> I rarely use Obsidian anymore.
+>
+> - Maintenance is limited to fixes for reported security vulnerabilities.
+> - No new features or non-security bug fixes are planned.
+
 [![release](https://img.shields.io/github/release/tadashi-aikawa/obsidian-embedded-code-title.svg)](https://github.com/tadashi-aikawa/obsidian-embedded-code-title/releases/latest)
 ![downloads](https://img.shields.io/github/downloads/tadashi-aikawa/obsidian-embedded-code-title/total)
 
