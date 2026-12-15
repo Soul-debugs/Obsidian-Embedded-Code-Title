@@ -1,13 +1,28 @@
 # Obsidian Embedded Code Title Plugin
 
+It is an Obsidian plugin which can embeds title to code blocks
+
+[![release](https://img.shields.io/github/release/tadashi-aikawa/obsidian-embedded-code-title.svg)](https://github.com/tadashi-aikawa/obsidian-embedded-code-title/releases/latest) ![downloads](https://img.shields.io/github/downloads/tadashi-aikawa/obsidian-embedded-code-title/total)
+
+## Table of contents
+
+- [🖋 Examples](#examples)
+- [No file name](#no-file-name)
+- [No file name but show a language name](#no-file-name-but-show-a-language-name)
+- [With a file name](#with-a-file-name)
+- [With a file name includes half spaces](#with-a-file-name-includes-half-spaces)
+- [🌍 Use on Obsidian Publish](#use-on-obsidian-publish)
+- [🖥️ For developers](#for-developers)
+- [Development](#development)
+- [Release](#release)
+
+---
+
 > [!IMPORTANT]
 > I rarely use Obsidian anymore.
 >
 > - Maintenance is limited to fixes for reported security vulnerabilities.
 > - No new features or non-security bug fixes are planned.
-
-[![release](https://img.shields.io/github/release/tadashi-aikawa/obsidian-embedded-code-title.svg)](https://github.com/tadashi-aikawa/obsidian-embedded-code-title/releases/latest)
-![downloads](https://img.shields.io/github/downloads/tadashi-aikawa/obsidian-embedded-code-title/total)
 
 This is an [Obsidian] plugin which can embeds title to code blocks.
 
@@ -100,3 +115,11 @@ task release VERSION=1.2.3
 
 [Obsidian]: https://obsidian.md/
 [Task]: https://taskfile.dev/#/
+
+## Contributing
+
+Open an issue before a large change.
+
+## License
+
+`MIT` — see [LICENSE](LICENSE), which is the original licence and has not been modified.
